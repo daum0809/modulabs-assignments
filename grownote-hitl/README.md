@@ -16,7 +16,7 @@ python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
-streamlit run app.py            # 웹 데모
+streamlit run app.py            # 웹 데모 (Windows: start_app.ps1 실행하면 켜고 브라우저까지 열기)
 python run_demo.py              # REPORT의 실행 결과 재현 → results/demo_result.md
 python -m unittest discover -s tests   # 테스트 10개
 ```
